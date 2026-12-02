@@ -1,28 +1,190 @@
 {
-  "examId": "ee-mega-test-01",
-  "title": "Electrical Engineering Live Test",
-  "subtitle": "All Semester Special Exam",
+  "examId": "ee-emi-test-01",
+  "title": "Electrical Measurement and Instrumentation Live Test",
+  "subtitle": "Diploma 3rd Semester Special Exam (2420302)",
   "status": "live",
-  "durationMinutes": 15,
-  "passcode": "EE2026",
+  "durationMinutes": 30,
+  "passcode": "EMI2026",
   "passingPercent": 40,
   "questions": [
     {
       "id": 1,
-      "question": "Which law states that induced EMF opposes the cause producing it?",
-      "options": ["Faraday's Law", "Lenz's Law", "Ohm's Law", "Coulomb's Law"],
+      "question": "Which torque is responsible for bringing the pointer of an indicating instrument back to its zero position when the deflecting torque is removed?",
+      "options": ["Deflecting torque", "Controlling torque", "Damping torque", "Eddy current torque"],
       "answer": 1
     },
     {
       "id": 2,
-      "question": "A transformer works on the principle of:",
-      "options": ["Self Induction", "Mutual Induction", "Static Electricity", "Electrolysis"],
-      "answer": 1
+      "question": "An energy meter (watt-hour meter) belongs to which category of measuring instruments?",
+      "options": ["Indicating instrument", "Recording instrument", "Integrating instrument", "Absolute instrument"],
+      "answer": 2
     },
     {
       "id": 3,
-      "question": "The power factor of a purely resistive circuit is:",
-      "options": ["Zero", "0.5 Lagging", "Unity (1)", "0.5 Leading"],
+      "question": "Which of the following damping methods is most commonly used in PMMC instruments?",
+      "options": ["Air friction damping", "Fluid friction damping", "Eddy current damping", "Gravity damping"],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "question": "The closeness with which an instrument reading approaches the true value of the quantity being measured is called:",
+      "options": ["Precision", "Resolution", "Accuracy", "Sensitivity"],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "question": "Errors that occur due to human mistakes such as misreading an instrument or improper recording of data are known as:",
+      "options": ["Systematic errors", "Random errors", "Gross errors", "Limiting errors"],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "question": "Permanent Magnet Moving Coil (PMMC) instruments can be used to measure:",
+      "options": ["AC quantities only", "DC quantities only", "Both AC and DC quantities", "High frequency AC only"],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "question": "To extend the range of a DC ammeter, a low resistance is connected in:",
+      "options": ["Series with the meter", "Parallel (shunt) with the meter", "Series with the load", "Parallel with the supply"],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "question": "To extend the range of a voltmeter, a high non-inductive resistance (multiplier) is connected in:",
+      "options": ["Parallel with the meter", "Series with the meter", "Parallel with the load", "Across the supply"],
+      "answer": 1
+    },
+    {
+      "id": 9,
+      "question": "Moving Iron (MI) instruments have a scale that is:",
+      "options": ["Uniform (Linear)", "Non-uniform (Cramped at the beginning)", "Logarithmic", "Exponential"],
+      "answer": 1
+    },
+    {
+      "id": 10,
+      "question": "What is the standard secondary current rating of a Current Transformer (CT)?",
+      "options": ["1 A or 5 A", "10 A or 15 A", "50 A or 100 A", "110 A"],
+      "answer": 0
+    },
+    {
+      "id": 11,
+      "question": "Why should the secondary winding of a Current Transformer (CT) never be kept open-circuited while the primary is energized?",
+      "options": ["It will draw zero current", "Dangerously high voltage is induced in the secondary", "The primary winding will burn immediately", "Frequency will drop to zero"],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "question": "What is the standard secondary voltage rating of a Potential Transformer (PT)?",
+      "options": ["230 V", "440 V", "110 V", "5 V"],
+      "answer": 2
+    },
+    {
+      "id": 13,
+      "question": "Which type of wattmeter can be used on both AC and DC circuits?",
+      "options": ["Induction type wattmeter", "Electrodynamometer type wattmeter", "Electrostatic wattmeter", "Thermal wattmeter"],
+      "answer": 1
+    },
+    {
+      "id": 14,
+      "question": "In the two-wattmeter method of three-phase power measurement, if both wattmeters read equal and positive values, the power factor of the load is:",
+      "options": ["Zero", "0.5 lagging", "0.866 lagging", "Unity (1)"],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "question": "In the two-wattmeter method, when the power factor of a balanced three-phase load is 0.5 lagging, one wattmeter reads total power and the other reads:",
+      "options": ["Equal positive value", "Negative value", "Zero", "Half of the total power"],
+      "answer": 2
+    },
+    {
+      "id": 16,
+      "question": "Creeping error in a single-phase induction type energy meter is prevented by:",
+      "options": ["Increasing shunt magnet flux", "Drilling two diametrically opposite holes in the aluminium disc", "Using a heavier braking magnet", "Reducing series coil turns"],
+      "answer": 1
+    },
+    {
+      "id": 17,
+      "question": "What is the main advantage of 'Phantom Loading' during the calibration/testing of high-capacity energy meters?",
+      "options": ["It increases meter speed", "It saves electrical power/energy during testing", "It eliminates creeping error", "It requires high voltage supply"],
+      "answer": 1
+    },
+    {
+      "id": 18,
+      "question": "Which bridge is specifically used for the accurate measurement of very low resistance (below 1 ohm)?",
+      "options": ["Wheatstone Bridge", "Schering Bridge", "Kelvin's Double Bridge", "Wien Bridge"],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "question": "Which bridge is most suitable for measuring medium resistance (from 1 ohm to a few megaohms)?",
+      "options": ["Kelvin's Double Bridge", "Wheatstone Bridge", "Maxwell's Bridge", "Schering Bridge"],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "question": "A Megger is primarily used for measuring:",
+      "options": ["Low resistance", "Medium resistance", "High insulation resistance", "Inductance"],
+      "answer": 2
+    },
+    {
+      "id": 21,
+      "question": "Which instrument is used to measure the resistance of an earth electrode?",
+      "options": ["Kelvin's bridge", "Earth Tester", "Synchroscope", "LCR Meter"],
+      "answer": 1
+    },
+    {
+      "id": 22,
+      "question": "Anderson's bridge is a modification of Maxwell's inductance-capacitance bridge and is used for measuring:",
+      "options": ["High resistance", "Self-inductance", "Capacitance", "Supply frequency"],
+      "answer": 1
+    },
+    {
+      "id": 23,
+      "question": "Which AC bridge is used to measure unknown capacitance and dissipation factor?",
+      "options": ["Maxwell's Bridge", "Anderson's Bridge", "Schering Bridge", "Kelvin's Bridge"],
+      "answer": 2
+    },
+    {
+      "id": 24,
+      "question": "Which of the following is used for measuring unknown audio frequency?",
+      "options": ["Schering Bridge", "Kelvin's Double Bridge", "Wien Bridge", "Megger"],
+      "answer": 2
+    },
+    {
+      "id": 25,
+      "question": "Which instrument is used to check the synchronism between an incoming alternator and the bus-bar?",
+      "options": ["Phase sequence indicator", "Synchroscope", "Power factor meter", "Frequency meter"],
+      "answer": 1
+    },
+    {
+      "id": 26,
+      "question": "Lissajous patterns on a Cathode Ray Oscilloscope (CRO) screen are used to measure:",
+      "options": ["Resistance and Inductance", "Phase difference and Frequency", "Power and Energy", "Insulation resistance"],
+      "answer": 1
+    },
+    {
+      "id": 27,
+      "question": "What is the heart of a Cathode Ray Oscilloscope (CRO)?",
+      "options": ["Time base generator", "Cathode Ray Tube (CRT)", "Trigger circuit", "Vertical amplifier"],
+      "answer": 1
+    },
+    {
+      "id": 28,
+      "question": "In a CRO, electrostatic deflection is generally preferred over electromagnetic deflection because:",
+      "options": ["It requires high current", "It works well at very high frequencies with low power consumption", "It gives larger deflection angle", "It is cheaper for TV tubes"],
+      "answer": 1
+    },
+    {
+      "id": 29,
+      "question": "A Q-meter works on the principle of:",
+      "options": ["Parallel resonance", "Series resonance", "Mutual induction", "Electromagnetic damping"],
+      "answer": 1
+    },
+    {
+      "id": 30,
+      "question": "Which type of recorder is used to plot the relationship between two independent variables (such as B-H curve or V-I characteristics)?",
+      "options": ["Strip chart recorder", "Circular chart recorder", "X-Y recorder", "Galvanometric recorder"],
       "answer": 2
     }
   ]
