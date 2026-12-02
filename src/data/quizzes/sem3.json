@@ -1,38 +1,363 @@
 {
-  "semester": 3,
-  "title": "3rd Semester",
-  "subjects": [
-    {
-      "subjectId": "ecn",
-      "subjectName": "Electrical Circuit & Network",
-      "color": "#00d2ff",
-      "questions": [
-        {
-          "id": 1,
-          "question": "Kirchhoff's Current Law (KCL) is based on the conservation of:",
-          "options": ["Energy", "Charge", "Mass", "Momentum"],
-          "answer": 1
-        },
-        {
-          "id": 2,
-          "question": "The unit of Inductance is:",
-          "options": ["Farad", "Ohm", "Henry", "Tesla"],
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "subjectId": "dc-machine",
-      "subjectName": "DC Machine",
-      "color": "#ffb703",
-      "questions": [
-        {
-          "id": 1,
-          "question": "The commutator in a DC generator acts as a:",
-          "options": ["Inverter", "Mechanical Rectifier", "Amplifier", "Filter"],
-          "answer": 1
-        }
-      ]
-    }
-  ]
+"semester": 3,
+"title": "3rd Semester",
+"subjects": [
+{
+"subjectId": "ecn",
+"subjectName": "Electrical Circuit & Network",
+"color": "#00d2ff",
+"questions": [
+{
+"id": 1,
+"question": "Kirchhoff's Current Law (KCL) is based on the conservation of:",
+"options": ["Energy", "Charge", "Mass", "Momentum"],
+"answer": 1
+},
+{
+"id": 2,
+"question": "The SI unit of Inductance is:",
+"options": ["Farad", "Ohm", "Henry", "Tesla"],
+"answer": 2
+},
+{
+"id": 3,
+"question": "Kirchhoff's Voltage Law (KVL) is valid for:",
+"options": [
+"Linear circuits only",
+"Non-linear circuits only",
+"Both linear and non-linear circuits",
+"Passive elements only"
+],
+"answer": 2
+},
+{
+"id": 4,
+"question": "The internal resistance of an ideal voltage source is:",
+"options": ["Zero", "Infinite", "100 Ohm", "1 Ohm"],
+"answer": 0
+},
+{
+"id": 5,
+"question": "The internal resistance of an ideal current source is:",
+"options": ["Zero", "1 Ohm", "Infinite", "Very low"],
+"answer": 2
+},
+{
+"id": 6,
+"question": "If three resistors of 6 Ω each are connected in Delta, the equivalent resistance of each branch in Star is:",
+"options": ["18 Ω", "2 Ω", "3 Ω", "6 Ω"],
+"answer": 1
+},
+{
+"id": 7,
+"question": "A network has 7 branches and 4 nodes. The number of independent mesh (loop) equations required is:",
+"options": ["3", "7", "4", "11"],
+"answer": 2
+},
+{
+"id": 8,
+"question": "Which of the following is a bilateral element?",
+"options": ["Diode", "Transistor", "Vacuum Tube", "Resistor"],
+"answer": 3
+},
+{
+"id": 9,
+"question": "True or False: Nodal analysis is primarily based on Kirchhoff's Current Law (KCL) and Ohm's Law.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 10,
+"question": "Supermesh analysis is used when a current source is present:",
+"options": [
+"Between two non-reference meshes",
+"In the outer branch of a single mesh",
+"In parallel with a voltage source",
+"Across a ground node"
+],
+"answer": 0
+},
+{
+"id": 11,
+"question": "Superposition theorem is NOT applicable for calculating:",
+"options": ["Voltage", "Current", "Power", "Node potential"],
+"answer": 2
+},
+{
+"id": 12,
+"question": "While finding Thevenin's equivalent resistance (Rth) of a network with independent sources:",
+"options": [
+"Voltage sources are open-circuited and current sources are short-circuited",
+"Voltage sources are short-circuited and current sources are open-circuited",
+"All sources are short-circuited",
+"All sources are open-circuited"
+],
+"answer": 1
+},
+{
+"id": 13,
+"question": "True or False: Maximum power is transferred from a DC source to a load when the load resistance equals the source internal resistance.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 14,
+"question": "Under Maximum Power Transfer condition, the efficiency of power transfer to the load is:",
+"options": ["100%", "75%", "50%", "25%"],
+"answer": 2
+},
+{
+"id": 15,
+"question": "Norton's equivalent circuit consists of:",
+"options": [
+"A voltage source in series with an equivalent impedance",
+"A current source in parallel with an equivalent impedance",
+"A current source in series with an equivalent impedance",
+"A voltage source in parallel with an equivalent impedance"
+],
+"answer": 1
+},
+{
+"id": 16,
+"question": "Reciprocity theorem is applicable ONLY to networks that are:",
+"options": [
+"Active and non-linear",
+"Unilateral and passive",
+"Time-varying",
+"Linear and bilateral"
+],
+"answer": 3
+},
+{
+"id": 17,
+"question": "Millman's theorem is used to combine multiple:",
+"options": [
+"Parallel voltage sources with series impedances",
+"Series current sources",
+"Delta connected loads",
+"Two-port networks in cascade"
+],
+"answer": 0
+},
+{
+"id": 18,
+"question": "True or False: Tellegen's theorem is valid for any lumped network regardless of whether the elements are linear or non-linear.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 19,
+"question": "In AC circuits, for maximum power transfer to a purely resistive load RL from a source impedance Zs = Rs + jXs, RL must be equal to:",
+"options": ["Rs", "Xs", "√(Rs² + Xs²)", "Rs - jXs"],
+"answer": 2
+},
+{
+"id": 20,
+"question": "The Form Factor of a pure sinusoidal alternating current waveform is:",
+"options": ["1.414", "1.11", "0.707", "0.637"],
+"answer": 1
+},
+{
+"id": 21,
+"question": "The Peak Factor (Crest Factor) of a pure sinusoidal wave is:",
+"options": ["1.11", "0.5", "1.732", "1.414"],
+"answer": 3
+},
+{
+"id": 22,
+"question": "True or False: In a purely capacitive AC circuit, the current lags behind the applied voltage by 90 degrees.",
+"options": ["True", "False"],
+"answer": 1
+},
+{
+"id": 23,
+"question": "The average power consumed in a purely inductive AC circuit over a complete cycle is:",
+"options": ["V × I", "0.5 × V × I", "Zero", "I² × XL"],
+"answer": 2
+},
+{
+"id": 24,
+"question": "In an R-L series AC circuit, the power factor is given by:",
+"options": ["Z / R", "R / Z", "XL / R", "XL / Z"],
+"answer": 1
+},
+{
+"id": 25,
+"question": "The unit of Reactive Power (Q) in an AC circuit is:",
+"options": ["Watt", "VA", "Joule", "VAR (Volt-Ampere Reactive)"],
+"answer": 3
+},
+{
+"id": 26,
+"question": "The reciprocal of impedance (Z) is called:",
+"options": ["Admittance (Y)", "Susceptance (B)", "Conductance (G)", "Reluctance (S)"],
+"answer": 0
+},
+{
+"id": 27,
+"question": "At series resonance in an R-L-C circuit, the total impedance of the circuit is:",
+"options": [
+"Maximum and equal to R",
+"Zero",
+"Minimum and equal to R",
+"Infinite"
+],
+"answer": 2
+},
+{
+"id": 28,
+"question": "The resonant frequency (fr) of a series RLC circuit is given by:",
+"options": ["2π√LC", "1 / (2π√LC)", "1 / √LC", "R / (2πL)"],
+"answer": 1
+},
+{
+"id": 29,
+"question": "True or False: A series resonant circuit is known as an Acceptor Circuit, while a parallel resonant circuit is known as a Rejector Circuit.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 30,
+"question": "At parallel resonance (anti-resonance), the dynamic impedance of a tank circuit is:",
+"options": ["R / (L·C)", "C / (L·R)", "√(L/C)", "L / (C·R)"],
+"answer": 3
+},
+{
+"id": 31,
+"question": "The Quality Factor (Q-factor) of a series RLC circuit at resonance is:",
+"options": ["(1/R)√(L/C)", "R√(C/L)", "ωL / C", "R / ωL"],
+"answer": 0
+},
+{
+"id": 32,
+"question": "Bandwidth (BW) of a resonant circuit is related to resonant frequency (fr) and Quality factor (Q) by:",
+"options": ["BW = fr × Q", "BW = Q / fr", "BW = fr / Q", "BW = fr + Q"],
+"answer": 2
+},
+{
+"id": 33,
+"question": "True or False: At resonance, the power factor of a series RLC circuit is unity (1.0).",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 34,
+"question": "In a balanced 3-phase Star (Y) connected system, the relationship between Line Voltage (VL) and Phase Voltage (Vph) is:",
+"options": ["VL = Vph", "VL = √3 × Vph", "VL = Vph / √3", "VL = 3 × Vph"],
+"answer": 1
+},
+{
+"id": 35,
+"question": "In a balanced 3-phase Delta (Δ) connected system, the relationship between Line Current (IL) and Phase Current (Iph) is:",
+"options": ["IL = Iph", "IL = Iph / √3", "IL = 3 × Iph", "IL = √3 × Iph"],
+"answer": 3
+},
+{
+"id": 36,
+"question": "In the Two-Wattmeter method of 3-phase power measurement, when the load power factor is 0.5 lagging, one of the wattmeters reads:",
+"options": ["Zero", "Negative", "Equal to the other wattmeter", "Infinite"],
+"answer": 0
+},
+{
+"id": 37,
+"question": "True or False: The Two-Wattmeter method can be used for both balanced and unbalanced 3-phase 3-wire loads.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 38,
+"question": "Total active power in a balanced 3-phase system is given by:",
+"options": [
+"3 · VL · IL · cosφ",
+"VL · IL · cosφ",
+"√3 · VL · IL · cosφ",
+"√3 · Vph · Iph · sinφ"
+],
+"answer": 2
+},
+{
+"id": 39,
+"question": "The coefficient of coupling (k) between two magnetically coupled coils is given by:",
+"options": ["√(L1·L2) / M", "M / √(L1·L2)", "M² / (L1·L2)", "M / (L1 + L2)"],
+"answer": 1
+},
+{
+"id": 40,
+"question": "When two coils L1 and L2 are connected in series-aiding with mutual inductance M, the total inductance is:",
+"options": ["L1 + L2 - 2M", "L1 + L2 + M", "L1 + L2 - M", "L1 + L2 + 2M"],
+"answer": 3
+},
+{
+"id": 41,
+"question": "True or False: An inductor opposes a sudden change in current, while a capacitor opposes a sudden change in voltage.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 42,
+"question": "The time constant (τ) of a series R-L circuit is:",
+"options": ["L / R", "R / L", "R × L", "1 / (R·L)"],
+"answer": 0
+},
+{
+"id": 43,
+"question": "The time constant (τ) of a series R-C circuit is:",
+"options": ["R / C", "C / R", "R × C", "1 / (R·C)"],
+"answer": 2
+},
+{
+"id": 44,
+"question": "At t = 0+ (immediately after switching), an uncharged capacitor acts as a:",
+"options": ["Open circuit", "Short circuit", "Constant current source", "Resistor"],
+"answer": 1
+},
+{
+"id": 45,
+"question": "At steady state (t → ∞) for a DC excitation, an ideal inductor acts as a:",
+"options": ["Open circuit", "Infinite impedance", "Capacitor", "Short circuit"],
+"answer": 3
+},
+{
+"id": 46,
+"question": "Z-parameters of a two-port network are also known as:",
+"options": [
+"Open-circuit impedance parameters",
+"Short-circuit admittance parameters",
+"Hybrid parameters",
+"Transmission parameters"
+],
+"answer": 0
+},
+{
+"id": 47,
+"question": "A two-port network is said to be symmetrical in terms of Z-parameters if:",
+"options": [
+"Z12 = Z21",
+"Z11 · Z22 - Z12 · Z21 = 1",
+"Z11 = Z22",
+"Z11 + Z22 = 0"
+],
+"answer": 2
+},
+{
+"id": 48,
+"question": "A two-port network is reciprocal in terms of ABCD (Transmission) parameters if:",
+"options": ["A = D", "AD - BC = 1", "B = C", "AD + BC = 0"],
+"answer": 1
+},
+{
+"id": 49,
+"question": "True or False: When two two-port networks are connected in cascade, the overall ABCD matrix is the product of their individual ABCD matrices.",
+"options": ["True", "False"],
+"answer": 0
+},
+{
+"id": 50,
+"question": "If a connected graph has 'N' nodes and 'B' branches, the number of twigs in any tree of the graph is:",
+"options": ["B - N + 1", "B - N", "N + 1", "N - 1"],
+"answer": 3
+}
+]
+}
+]
 }
