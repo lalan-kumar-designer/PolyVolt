@@ -1,0 +1,29 @@
+{
+  "examId": "ee-mega-test-01",
+  "title": "Electrical Engineering Live Test",
+  "subtitle": "All Semester Special Exam",
+  "status": "live",
+  "durationMinutes": 15,
+  "passcode": "EE2026",
+  "passingPercent": 40,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which law states that induced EMF opposes the cause producing it?",
+      "options": ["Faraday's Law", "Lenz's Law", "Ohm's Law", "Coulomb's Law"],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "question": "A transformer works on the principle of:",
+      "options": ["Self Induction", "Mutual Induction", "Static Electricity", "Electrolysis"],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "question": "The power factor of a purely resistive circuit is:",
+      "options": ["Zero", "0.5 Lagging", "Unity (1)", "0.5 Leading"],
+      "answer": 2
+    }
+  ]
+}
