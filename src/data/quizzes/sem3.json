@@ -1,0 +1,38 @@
+{
+  "semester": 3,
+  "title": "3rd Semester",
+  "subjects": [
+    {
+      "subjectId": "ecn",
+      "subjectName": "Electrical Circuit & Network",
+      "color": "#00d2ff",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Kirchhoff's Current Law (KCL) is based on the conservation of:",
+          "options": ["Energy", "Charge", "Mass", "Momentum"],
+          "answer": 1
+        },
+        {
+          "id": 2,
+          "question": "The unit of Inductance is:",
+          "options": ["Farad", "Ohm", "Henry", "Tesla"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "subjectId": "dc-machine",
+      "subjectName": "DC Machine",
+      "color": "#ffb703",
+      "questions": [
+        {
+          "id": 1,
+          "question": "The commutator in a DC generator acts as a:",
+          "options": ["Inverter", "Mechanical Rectifier", "Amplifier", "Filter"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
